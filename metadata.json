@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Cultural Eye - Sigiriya",
+  "description": "A high-end, experiential tourism website for Sigiriya, featuring interactive storytelling, a seamless booking system, and an artisan gallery with a modern Sri Lankan aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
